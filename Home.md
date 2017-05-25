@@ -1,4 +1,4 @@
-Google Cloud Tools for Team Foundation Server
+# Google Cloud Tools for Team Foundation Server
 
 This extension provides a service endpoint and build tasks to make deploying to
 Google Cloud Platform a breeze.
