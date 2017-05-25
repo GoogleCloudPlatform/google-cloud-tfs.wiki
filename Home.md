@@ -20,7 +20,7 @@ build task at the beginning of your build.
 The provided build tasks connect to Google Cloud Platform through a service
 endpoint.
 
-![Service Endpoint Image](../../raw/master/images/screenshots/ServiceEndpoint.png)
+![Service Endpoint Image](raw/master/images/screenshots/ServiceEndpoint.png)
 
 Adding a Google Cloud Platform service endpoint is easy. Get a JSON key file
 for your service account, copy the contents into the text area and name your
@@ -30,9 +30,9 @@ connection.
 
 The extension installs the following tasks:
 
-  ![Deploy tasks](../../raw/master/images/screenshots/DeployTasksCatalog.png)
-  ![Package tasks](../../raw/master/images/screenshots/CloudContainerBuildCatalog.png)
-  ![Utility tasks](../../raw/master/images/screenshots/UtilityTasksCatalog.png)
+  ![Deploy tasks](raw/master/images/screenshots/DeployTasksCatalog.png)
+  ![Package tasks](raw/master/images/screenshots/CloudContainerBuildCatalog.png)
+  ![Utility tasks](raw/master/images/screenshots/UtilityTasksCatalog.png)
   - **[Deploy to Google App Engine][deploy-gae]**: Deploy ASP.NET Core and other
   application to [Google App Engine][AppEngine]
   - **[Deploy to Google Container Engine][deploy-gke]**: Deploy ASP.NET Core and
